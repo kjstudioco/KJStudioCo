@@ -47,11 +47,26 @@
 
   document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener("click", event => {
-      const target = document.querySelector(link.getAttribute("href"));
+      const href = link.getAttribute("href");
+      if (!href || href === "#") return;
+      const target = document.getElementById(href.slice(1));
       if (!target) return;
       event.preventDefault();
+      if (location.hash !== href) history.pushState(null, "", href);
       target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     });
   });
 
+})();
+
+(() => {
+  // Keep the selected service on its enquiry without adding a required field.
+  const form = document.getElementById("project-enquiry");
+  const interest = new URLSearchParams(location.search).get("project");
+  if (form && interest && interest.length <= 90) {
+    form.elements.interest.value = interest;
+    const label = form.querySelector(".kj-interest");
+    label.textContent = "You’re asking about: " + interest;
+    label.hidden = false;
+  }
 })();
