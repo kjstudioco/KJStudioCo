@@ -1,0 +1,48 @@
+/* Original portfolio and conversion refresh. Existing sections keep their URLs. */
+.studio-hero,.cinematic-page .studio-cin-hero{
+  display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:2.5rem;
+  padding-top:clamp(2.5rem,6vw,6.5rem);padding-bottom:clamp(2.75rem,7vw,7rem);
+  color:#f9f3e8;background:radial-gradient(ellipse at 80% 90%,#302619 0%,#181511 40%,#100f0e 78%);
+}
+.studio-hero-copy,.studio-cin-copy,.studio-feature{min-width:0}
+.studio-kicker,.studio-cin-hero .eyebrow{display:flex;gap:.55rem;align-items:center;color:#e7bb79;font:700 .68rem/1.5 'DM Sans',sans-serif;letter-spacing:.16em}
+.studio-kicker span{height:1px;width:2rem;background:#d4a467}
+.studio-hero h1,.cinematic-page .studio-cin-hero h1{font-size:clamp(2.7rem,10.7vw,5.6rem);line-height:1;letter-spacing:-.07em;margin:.85rem 0 1.2rem;font-weight:750;overflow-wrap:normal}
+.studio-hero h1 em,.cinematic-page .studio-cin-hero h1 em{font-family:'Playfair Display',Georgia,serif;font-weight:500;letter-spacing:-.05em;color:#edc98e}
+.studio-hero-copy>p:not(.studio-kicker),.cinematic-page .studio-cin-hero .cin-lede{max-width:29rem;color:#d7ccbd;font-size:clamp(1rem,1.7vw,1.16rem);line-height:1.62;margin:0 0 1.5rem}
+.studio-hero .studio-cta,.studio-cin-hero .studio-cta{color:#1d140b;background:#efc98e;text-decoration:none;display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:.75rem;padding:.8rem 1.2rem;border-radius:2px;font-weight:800;transition:background .2s ease}
+.studio-cta:hover{background:#ffe2b2!important}
+.studio-quiet{color:#f2dbc0;font-size:.88rem;font-weight:650;text-decoration-thickness:1px;text-underline-offset:4px}
+.studio-hero-copy .studio-quiet{display:inline-block;margin:.85rem 0 0 1rem}
+.studio-feature{margin:0;align-self:center;background:#110e0b;border:1px solid #725940;border-radius:.35rem;box-shadow:0 24px 52px #0006;overflow:hidden}
+.studio-feature video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#100e0a;object-fit:contain}
+.studio-feature figcaption{padding:.75rem .9rem;display:flex;align-items:flex-end;justify-content:space-between;gap:.6rem;color:#ddb17b;font:700 clamp(.52rem,1vw,.67rem)/1.45 'DM Sans',sans-serif;letter-spacing:.10em}
+.studio-feature figcaption strong{display:block;color:#f5e6d0;font-size:clamp(.86rem,2vw,1.24rem);letter-spacing:.015em;margin-top:.18rem}
+.studio-price{display:flex;align-items:center;gap:.9rem;margin:0;color:#e8cfad;font-size:.85rem;line-height:1.35}
+.studio-price strong{font-weight:750;font-size:2.15rem;line-height:1;color:#f6d6a4;letter-spacing:-.055em}
+.cinematic-page .studio-cin-hero .cin-actions{display:flex;gap:1rem;align-items:center;margin:1.25rem 0 0}
+.studio-films{display:grid;grid-template-columns:minmax(0,1fr);gap:.85rem;margin-top:2rem}
+.studio-tile{margin:0;min-width:0;display:block;color:#f1e7d5;background:#18130e;text-decoration:none;border:1px solid #3d3024;overflow:hidden;border-radius:.25rem}
+.studio-tile img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#241d16}
+.studio-tile>span,.studio-tile strong{display:block;padding:0 .85rem}
+.studio-tile>span{color:#dcaf76;letter-spacing:.09em;font-size:.65rem;margin:.8rem 0 .25rem}
+.studio-tile strong{font-size:1.1rem;margin-bottom:.9rem}
+.studio-tile strong i{float:right;font-style:normal}
+a.studio-tile:hover{border-color:#c89355}
+.studio-work-note,.studio-form-fallback{font-size:.83rem;color:#5e574b;line-height:1.6;margin:1rem 0}
+.studio-form-fallback{margin-bottom:0}
+.studio-form-fallback a{color:inherit;font-weight:750;text-underline-offset:3px}
+.studio-home .inquiry-form :is(input,select,textarea){font-size:1rem;min-width:0}
+.studio-home #contact,.studio-feature[id]{scroll-margin-top:6rem}
+@media(min-width:680px){
+  .studio-films{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:880px){
+  .studio-hero,.cinematic-page .studio-cin-hero{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(2rem,4vw,5rem);padding-block:clamp(4rem,7vw,7.5rem)}
+  .studio-hero h1,.cinematic-page .studio-cin-hero h1{font-size:clamp(3rem,5.15vw,6rem)}
+  .studio-feature figcaption{padding:.9rem 1.15rem}
+}
+@media(max-width:370px){
+  .studio-hero h1,.cinematic-page .studio-cin-hero h1{font-size:2.45rem}
+  .studio-hero-copy .studio-quiet{margin-left:.6rem}
+}
