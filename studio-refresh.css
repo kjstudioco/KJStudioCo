@@ -98,3 +98,31 @@ a.studio-tile:hover{border-color:#c89355}
 }
 @media(max-width:400px){.case-page .case-top .case-back{order:3;flex-basis:100%;margin-inline-start:0}.studio-home .form-submit{min-width:0}}
 @media(max-width:365px){.studio-home .ticker-track{font-size:.5rem}}
+
+/* Mobile case work should scroll freely; artwork is never under a floating header. */
+.case-page .case-top{background:#f8f3e9}
+.kj-case-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.2rem,3vw,2rem);margin-block:1.8rem 2.15rem}
+.kj-case-sample{margin:0;min-width:0}
+.kj-photo-ad{position:relative;display:grid;align-items:end;isolation:isolate;min-width:0;aspect-ratio:4/5;overflow:hidden;border-radius:.65rem;background:#241a14;color:#fff2df;border:1px solid #624b39;box-shadow:0 12px 32px #2615061b}
+.kj-photo-ad img,.kj-photo-ad::after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kj-photo-ad img{z-index:-2}
+.kj-photo-ad::after{content:"";z-index:-1;background:linear-gradient(0deg,#170e08f7 0%,#170e08aa 23%,transparent 65%)}
+.kj-photo-ad--forme img{object-position:50% 43%}
+.kj-photo-ad--detail img{object-position:62% 55%}
+.kj-photo-ad--ember img{object-position:56% 50%}
+.kj-photo-ad--ember-alt img{object-position:53% 50%}
+.kj-photo-copy{padding:clamp(1.15rem,4vw,2.25rem);display:grid;gap:.55rem}
+.kj-photo-copy>span{font-size:.65rem;font-weight:750;letter-spacing:.14em;color:#ffcf9d}
+.kj-photo-copy strong{font:600 clamp(2rem,5.35vw,4.35rem)/.95 var(--serif);letter-spacing:-.055em;text-wrap:balance}
+.kj-photo-ad--ember .kj-photo-copy strong{font-family:var(--display);font-weight:850;letter-spacing:-.065em}
+.kj-photo-copy small{font-size:clamp(.76rem,1.5vw,.96rem);color:#f2d7b9}
+.kj-case-sample figcaption{display:grid;gap:.2rem;color:#5b5145;font-size:.91rem;line-height:1.55;padding:.95rem .05rem 0}
+.kj-case-sample figcaption strong{color:#30251b}
+@media(max-width:700px){
+ .case-page .case-top{position:relative;top:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem .75rem;padding-block:.72rem .65rem}
+ .case-page .case-top .wordmark{min-width:0;grid-column:1;grid-row:1}
+ .case-page .case-top .case-quote{grid-column:2;grid-row:1;display:inline-flex;gap:.3rem;align-items:center;min-height:44px}
+ .case-page .case-top .case-back{grid-column:1/-1;grid-row:2;margin:0;padding-block:.28rem;font-size:.65rem}
+ .kj-case-gallery{grid-template-columns:minmax(0,1fr)}
+ .kj-photo-copy strong{font-size:clamp(2.1rem,10vw,3.8rem)}
+}
